@@ -1,0 +1,15 @@
+{
+  "version": "v20261205_190839",
+  "algorithm": "ridge",
+  "holdout_mae": 2.588068524341279,
+  "all_candidates": {
+    "ridge": 2.588,
+    "boosted_trees": 2.62
+  },
+  "persistence_mae": 2.9424657534246577,
+  "climatology_mae": 4.8208025114155255,
+  "holdout_start": "2025-12-05",
+  "passed_gate": true,
+  "n_train_rows": 6162,
+  "train_end": "2026-12-04"
+}
