@@ -1,15 +1,15 @@
 {
-  "version": "v20261205_190839",
-  "algorithm": "ridge",
-  "holdout_mae": 2.588068524341279,
+  "version": "v20261219_083214",
+  "algorithm": "boosted_trees",
+  "holdout_mae": 2.526766459517112,
   "all_candidates": {
-    "ridge": 2.588,
-    "boosted_trees": 2.62
+    "ridge": 2.553,
+    "boosted_trees": 2.527
   },
-  "persistence_mae": 2.9424657534246577,
-  "climatology_mae": 4.8208025114155255,
-  "holdout_start": "2025-12-05",
+  "persistence_mae": 2.8112328767123285,
+  "climatology_mae": 4.8808127853881285,
+  "holdout_start": "2025-12-19",
   "passed_gate": true,
-  "n_train_rows": 6162,
-  "train_end": "2026-12-04"
+  "n_train_rows": 6176,
+  "train_end": "2026-12-18"
 }
